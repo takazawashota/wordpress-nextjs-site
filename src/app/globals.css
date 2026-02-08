@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+/* Calendar styling */
+.react-calendar {
+  width: 100%;
+  border: none;
+  font-family: inherit;
+}
+
+.react-calendar__tile {
+  padding: 1rem 0.5rem;
+  background: white;
+  border-radius: 0.5rem;
+  margin: 0.125rem;
+}
+
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #eff6ff;
+}
+
+.react-calendar__tile--active {
+  background-color: #2563eb !important;
+  color: white;
+}
+
+.react-calendar__tile--now {
+  background-color: #fef3c7;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+.react-calendar__navigation button {
+  min-width: 44px;
+  background: none;
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.react-calendar__navigation button:enabled:hover,
+.react-calendar__navigation button:enabled:focus {
+  background-color: #f3f4f6;
+  border-radius: 0.5rem;
+}
+
+.react-calendar__navigation button:disabled {
+  background-color: transparent;
+  color: #9ca3af;
+}
+
+/* WordPress記事コンテンツのスタイリング */
+.wp-post-content {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #333;
+}
+
+.wp-post-content h2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 0 0.75rem 1.25rem;
+  border-left: 4px solid #16a34a;
+  background: linear-gradient(to right, #f0fdf4, transparent);
+}
+
+.wp-post-content h3 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #bbf7d0;
+}
+
+.wp-post-content h4 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.wp-post-content p {
+  color: #333;
+  line-height: 1.875;
+  margin-bottom: 1.5rem;
+}
+
+.wp-post-content a {
+  color: #16a34a;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 2px solid #bbf7d0;
+  transition: all 0.2s;
+}
+
+.wp-post-content a:hover {
+  color: #15803d;
+  border-bottom-color: #86efac;
+}
+
+.wp-post-content img {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  margin: 2rem auto;
+  border: 1px solid #e5e7eb;
+  max-width: 100%;
+  height: auto;
+}
+
+.wp-post-content pre {
+  background-color: #111827;
+  color: #f3f4f6;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  border: 1px solid #374151;
+  overflow-x: auto;
+}
+
+.wp-post-content code {
+  color: #166534;
+  background-color: #f0fdf4;
+  padding: 0.125rem 0.5rem;
+  border-radius: 0.25rem;
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.wp-post-content pre code {
+  color: #f3f4f6;
+  background-color: transparent;
+  padding: 0;
+  font-weight: 400;
+}
+
+.wp-post-content ul,
+.wp-post-content ol {
+  margin: 1.5rem 0;
+  padding-left: 1.5rem;
+}
+
+.wp-post-content ul {
+  list-style-type: disc;
+}
+
+.wp-post-content ol {
+  list-style-type: decimal;
+}
+
+.wp-post-content li {
+  color: #333;
+  line-height: 1.75;
+  padding-left: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.wp-post-content li::marker {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.wp-post-content blockquote {
+  border-left: 4px solid #22c55e;
+  background-color: #f0fdf4;
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  font-style: italic;
+  color: #333;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.wp-post-content table {
+  margin: 2rem 0;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.wp-post-content thead {
+  background-color: #16a34a;
+  color: white;
+}
+
+.wp-post-content th {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  font-weight: 600;
+  border: 1px solid #15803d;
+}
+
+.wp-post-content td {
+  padding: 0.75rem 1rem;
+  border: 1px solid #d1d5db;
+}
+
+.wp-post-content tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+.wp-post-content hr {
+  margin: 2.5rem 0;
+  border: none;
+  border-top: 2px solid #d1d5db;
+}
+
+.wp-post-content strong {
+  color: #333;
+  font-weight: bold;
+}
+
+.wp-post-content figcaption {
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* カスタムアニメーション */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite linear;
+}
